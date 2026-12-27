@@ -10,10 +10,10 @@ The pinned visual assets have separate terms: [Default Dark Mode](https://modrin
 
 ## Storm Survival compatibility projects
 
-- [Crop Farmland Compat](https://modrinth.com/mod/storm-survival-crop-farmland-compat) `0.2.0+mc1.20.1`: MIT; see the [pinned source license](https://github.com/sqwiziiy/storm-survival-crop-farmland-compat/blob/v0.2.0%2Bmc1.20.1/LICENSE).
-- [Backpack Slot Death Drop](https://modrinth.com/mod/storm-survival-backpack-slot-death-drop) `0.1.6+mc1.20.1`: MIT; see the [pinned source license](https://github.com/sqwiziiy/Storm-Survival-Backpack-Slot-Death-Drop/blob/v0.1.6%2Bmc1.20.1/LICENSE).
-- [Farmland Compat](https://modrinth.com/mod/storm-survival-farmland-compat) `0.1.0+mc1.20.1`: MIT; the [pinned source license](https://github.com/sqwiziiy/storm-survival-farmland-compat/blob/v0.1.0%2Bmc1.20.1/LICENSE) states `Copyright (c) 2026 sqwiziiy`. The embedded ZIP does not contain this notice; the `.mrpack` carries the exact MIT license text separately at `overrides/licenses/FARMLAND-COMPAT-MIT.txt`.
-- [Runtime Compat](https://modrinth.com/mod/storm-survival-runtime-compat) `0.1.0+mc1.20.1`: GPL-3.0-or-later; its [pinned source](https://github.com/sqwiziiy/Storm-Survival-Runtime-Compat/tree/v0.1.0%2Bmc1.20.1) and embedded ZIP retain `LICENSE` and `NOTICE.txt`.
+- [Crop Farmland Compat](https://modrinth.com/mod/storm-survival-crop-farmland-compat) `0.2.0+mc1.20.1`: MIT; see the [pinned source license](https://github.com/MrMentality/storm-survival-crop-farmland-compat/blob/v0.2.0%2Bmc1.20.1/LICENSE).
+- [Backpack Slot Death Drop](https://modrinth.com/mod/storm-survival-backpack-slot-death-drop) `0.1.6+mc1.20.1`: MIT; see the [pinned source license](https://github.com/MrMentality/Storm-Survival-Backpack-Slot-Death-Drop/blob/v0.1.6%2Bmc1.20.1/LICENSE).
+- [Farmland Compat](https://modrinth.com/mod/storm-survival-farmland-compat) `0.1.0+mc1.20.1`: MIT; the [pinned source license](https://github.com/MrMentality/storm-survival-farmland-compat/blob/v0.1.0%2Bmc1.20.1/LICENSE) states `Copyright (c) 2026 sqwiziiy`. The embedded ZIP does not contain this notice; the `.mrpack` carries the exact MIT license text separately at `overrides/licenses/FARMLAND-COMPAT-MIT.txt`.
+- [Runtime Compat](https://modrinth.com/mod/storm-survival-runtime-compat) `0.1.0+mc1.20.1`: GPL-3.0-or-later; its [pinned source](https://github.com/MrMentality/Storm-Survival-Runtime-Compat/tree/v0.1.0%2Bmc1.20.1) and embedded ZIP retain `LICENSE` and `NOTICE.txt`.
 
 These separate projects keep their own licenses and copyright notices. The root MPL-2.0 license does not replace them.
 

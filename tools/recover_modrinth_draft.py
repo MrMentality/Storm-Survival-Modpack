@@ -18,7 +18,7 @@ SOURCE_COMMIT = "85b1c2f104dd61a8de3b16244c2552e893c5450d"
 FILENAME = "storm-survival-1.0.0+mc1.20.1.mrpack"
 ARCHIVE_SHA256 = "aa93445232c9ab950c1592cc3def6d08732e0e21d5fc6df794d8b1006abe586f"
 ARCHIVE_SIZE = 66318
-REPOSITORY = "sqwiziiy/Storm-Survival-Modpack"
+REPOSITORY = "MrMentality/Storm-Survival-Modpack"
 
 
 def check_source_identity(tag_commit: str, main_commit: str, reachable: bool) -> None:
